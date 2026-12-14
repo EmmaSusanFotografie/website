@@ -1,0 +1,12 @@
+/* Aanvullingen voor de platte versie */
+
+/* Instagram: vaste foto's in plaats van de plugin */
+#sb_instagram .sbi_photo img,
+.sbi_photo img { opacity: 1 !important; display: block !important; width: 100%; height: 100%; object-fit: cover; }
+#sb_instagram .sbi_item, .sbi_transition { opacity: 1 !important; }
+#sb_instagram .sbi_photo { display: block; aspect-ratio: 1 / 1; overflow: hidden; height: auto !important; }
+
+/* Formulier-bevestiging */
+.gform_confirmation_wrapper { padding: 24px 0; }
+.gform_confirmation_message { font-size: 1.05em; }
+.es-download { display: inline-block; margin-top: 14px; padding: 12px 24px; background: #333; color: #fff !important; text-decoration: none; }
